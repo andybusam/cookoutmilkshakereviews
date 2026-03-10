@@ -1,0 +1,98 @@
+/* Cook Out milkshake custom styles */
+
+/* Overall red backdrop */
+body {
+  background-color: #ff0000;
+}
+
+section {
+  background-color: #ff0000;
+}
+
+/* Navbar styling to match original look */
+.navbar-custom {
+  background-color: #ff0000;
+  border-color: #ff0000;
+}
+
+.navbar-custom .navbar-brand,
+.navbar-custom .nav li a {
+  color: #ffd633;
+}
+
+.navbar-custom .navbar-brand:hover,
+.navbar-custom .navbar-brand:focus,
+.navbar-custom .nav li a:hover,
+.navbar-custom .nav li a:focus {
+  color: #ffffff;
+}
+
+/* Section headings and subheadings */
+#services .section-heading,
+#portfolio .section-heading,
+#about .section-heading,
+#team .section-heading {
+  color: #ffd633;
+}
+
+#services .section-subheading,
+#portfolio .section-subheading,
+#about .section-subheading,
+#team .section-subheading {
+  color: #ffffff;
+}
+
+/* Rubric section: white text so it stays readable; star icons sized so they don’t cover gif/text */
+#services .service-heading,
+#services h5,
+#services .text-muted,
+#services p {
+  color: #ffffff;
+}
+
+#services .fa-stack img {
+  max-width: 80px;
+  max-height: 80px;
+  display: block;
+  margin: 0 auto;
+}
+
+/* An Ode to Cook Out section: white text */
+#about .section-heading,
+#about .timeline-body,
+#about .timeline-body p,
+#about p,
+#about .text-muted {
+  color: #ffffff;
+}
+
+/* Portfolio grid cards */
+#portfolio .portfolio-caption {
+  background-color: #ffffff;
+  border-top: 4px solid #ff0000;
+  border-bottom: 4px solid #ff0000;
+}
+
+#portfolio .portfolio-caption h4 {
+  color: #000000;
+  font-weight: 700;
+}
+
+#portfolio .portfolio-caption p.text-muted {
+  color: #ff0000;
+}
+
+/* Portfolio hover overlay (yellow with black plus icon) */
+#portfolio .portfolio-hover {
+  background-color: #ffff00;
+  opacity: 0;
+  transition: all 0.2s ease-in-out;
+}
+
+#portfolio .portfolio-link:hover .portfolio-hover {
+  opacity: 1;
+}
+
+#portfolio .portfolio-hover-content i {
+  color: #000000;
+}
