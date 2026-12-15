@@ -8,6 +8,9 @@ updates:
       # The site is built on Bootstrap 3. Moving to 4 or 5 is a redesign, not an update.
       - dependency-name: bootstrap
         update-types: ["version-update:semver-major"]
+      # Bootstrap 3's JavaScript refuses to run on jQuery 4.
+      - dependency-name: jquery
+        update-types: ["version-update:semver-major"]
       - dependency-name: font-awesome
         update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
