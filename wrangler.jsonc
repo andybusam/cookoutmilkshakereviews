@@ -16,7 +16,7 @@
   },
   "vars": {
     // Added to the stored count, so the counter can pick up where the old one left off.
-    "COUNTER_START": "0"
+    "COUNTER_START": "7973200"
   },
   "durable_objects": {
     "bindings": [{ "name": "HIT_COUNTER", "class_name": "HitCounter" }]
