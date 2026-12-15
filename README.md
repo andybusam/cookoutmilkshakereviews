@@ -33,7 +33,7 @@ The site is hosted on [Cloudflare](https://developers.cloudflare.com/workers/sta
 - `wrangler.jsonc` tells Cloudflare to run `npm run build`, which copies only the website files into `dist/`, then serve `dist/`.
 - `_headers` sets the security headers (Content Security Policy, HSTS and friends) and cache rules.
 - `404.html` is the not-found page.
-- `src/worker.js` runs the footer hit counter at `/hits.svg`. The count lives in a Cloudflare Durable Object. To start from a specific number, set `COUNTER_START` in `wrangler.jsonc`.
+- `src/worker.js` runs the footer hit counter at `/hits.svg`. The count lives in a Cloudflare Durable Object. To start from a specific number, set `COUNTER_START` in `wrangler.jsonc`. It's set to 7,973,200, the last number the old SimpleHitCounter showed (Nov 2021, via the Wayback Machine).
 - `npm run preview` runs the Cloudflare version locally.
 
 ### One-time setup

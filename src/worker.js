@@ -12,10 +12,11 @@ export class HitCounter extends DurableObject {
 }
 
 function counterSvg(n) {
-  const digits = String(n).padStart(6, '0');
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="83" height="18" viewBox="0 0 83 18" role="img" aria-label="${n} visits">
-<rect width="83" height="18" fill="#000"/>
-<text x="41.5" y="13.5" fill="#fff" font-family="Courier New, Courier, monospace" font-size="14" font-weight="bold" text-anchor="middle" letter-spacing="1">${digits}</text>
+  const digits = String(n).padStart(9, '0');
+  const w = digits.length * 10 + 10;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="18" viewBox="0 0 ${w} 18" role="img" aria-label="${n} visits">
+<rect width="${w}" height="18" fill="#000"/>
+<text x="${w / 2}" y="13.5" fill="#fff" font-family="Courier New, Courier, monospace" font-size="14" font-weight="bold" text-anchor="middle" letter-spacing="1">${digits}</text>
 </svg>`;
 }
 
