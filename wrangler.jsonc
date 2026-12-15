@@ -1,13 +1,33 @@
 // Cloudflare deploy config. Cloudflare runs `npm run build`, then serves dist/ as a static site.
+// src/worker.js only handles /hits.svg (the footer hit counter); everything else is a static file.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "cookoutmilkshakereviews",
+  "main": "src/worker.js",
   "compatibility_date": "2026-12-08",
   "build": {
     "command": "npm run build"
   },
   "assets": {
     "directory": "dist",
-    "not_found_handling": "404-page"
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/hits.svg"]
+  },
+  "vars": {
+    // Added to the stored count, so the counter can pick up where the old one left off.
+    "COUNTER_START": "7973200"
+  },
+  "durable_objects": {
+    "bindings": [{ "name": "HIT_COUNTER", "class_name": "HitCounter" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["HitCounter"] }],
+  // Settings for PR preview builds (`wrangler preview`). Each preview gets its own
+  // empty counter, so previews never touch the live count.
+  "previews": {
+    "vars": { "COUNTER_START": "0" },
+    "durable_objects": {
+      "bindings": [{ "name": "HIT_COUNTER", "class_name": "HitCounter" }]
+    }
   }
 }
