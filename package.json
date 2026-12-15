@@ -6,7 +6,9 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
+    "build": "node scripts/build.js",
     "test": "node scripts/check-site.js",
+    "preview": "npm run build && npx wrangler dev",
     "build:css": "sass scss/agency.scss css/agency.css --no-source-map && sass scss/agency.scss css/agency.min.css --style=compressed --no-source-map",
     "vendor": "cp node_modules/bootstrap/dist/css/bootstrap.min.css vendor/bootstrap/css/ && cp node_modules/bootstrap/dist/js/bootstrap.min.js vendor/bootstrap/js/ && cp node_modules/bootstrap/dist/fonts/* vendor/bootstrap/fonts/ && cp node_modules/jquery/dist/jquery.min.js node_modules/jquery/dist/jquery.js vendor/jquery/ && cp node_modules/jquery.easing/jquery.easing.min.js vendor/jquery-easing/ && cp -R node_modules/font-awesome/css node_modules/font-awesome/fonts vendor/font-awesome/"
   },

@@ -28,19 +28,19 @@ The site uses Bootstrap 3, jQuery 3, and the Start Bootstrap Agency theme. Custo
 
 ## Deployment
 
-The site is hosted on [Cloudflare Pages](https://developers.cloudflare.com/pages/) and deploys automatically whenever `master` changes. There is no build step: Cloudflare serves the repo as is.
+The site is hosted on [Cloudflare](https://developers.cloudflare.com/workers/static-assets/) as a static site and deploys automatically whenever `master` changes.
 
+- `wrangler.jsonc` tells Cloudflare to run `npm run build`, which copies only the website files into `dist/`, then serve `dist/`.
 - `_headers` sets the security headers (Content Security Policy, HSTS and friends) and cache rules.
-- `_redirects` hides source files that aren't part of the website.
 - `404.html` is the not-found page.
+- `npm run preview` runs the Cloudflare version locally.
 
 ### One-time setup
 
-1. In the Cloudflare dashboard, go to **Workers & Pages**, create a Pages project, and connect this GitHub repo.
-2. Production branch: `master`. Framework preset: None. Build command: leave empty. Build output directory: `/`.
-3. Add the domain to Cloudflare (free plan) and switch the nameservers at Namecheap to the two Cloudflare gives you. The domain stays registered at Namecheap. Cloudflare needs to run DNS for an apex domain like `cookoutmilkshakereviews.com`.
-4. In the Pages project, add both `cookoutmilkshakereviews.com` and `www.cookoutmilkshakereviews.com` as custom domains, then add a redirect rule from `www` to the bare domain.
-5. Once the new site is live, retire the old Surge project with `npx surge teardown cookoutmilkshakereviews.com`.
+1. In the Cloudflare dashboard, go to **Workers & Pages**, create an application, and import this GitHub repo. Leave the build command empty and the deploy command as `npx wrangler deploy`. The settings in `wrangler.jsonc` take care of the rest.
+2. Add the domain to Cloudflare (free plan) and switch the nameservers at Namecheap to the two Cloudflare gives you. The domain stays registered at Namecheap.
+3. In the project's **Settings > Domains & Routes**, add `cookoutmilkshakereviews.com` and `www.cookoutmilkshakereviews.com` as custom domains, then add a redirect rule from `www` to the bare domain.
+4. Once the new site is live, retire the old Surge project with `npx surge teardown cookoutmilkshakereviews.com`.
 
 ## Keeping it safe
 
