@@ -96,3 +96,52 @@ section {
 #portfolio .portfolio-hover-content i {
   color: #000000;
 }
+
+/* Hero heading is now an h1 for SEO; keep the original look */
+header .intro-text h1.intro-heading {
+  margin-top: 0;
+}
+
+/* Buy Us a Shake link in the nav */
+.navbar-custom .nav li a.bmc-nav {
+  color: #ffffff;
+}
+
+.navbar-custom .nav li a.bmc-nav:hover,
+.navbar-custom .nav li a.bmc-nav:focus {
+  color: #ffd633;
+}
+
+/* FAQ section */
+#faq .section-heading {
+  color: #ffd633;
+}
+
+#faq .section-subheading,
+#faq .faq-list dt,
+#faq .faq-list dd {
+  color: #ffffff;
+}
+
+#faq .faq-list dt {
+  font-family: "Montserrat", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  margin-top: 25px;
+}
+
+#faq .faq-list dd {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+#faq .bmc-cta {
+  margin-top: 50px;
+}
+
+/* Keyboard users can see where they are */
+a:focus-visible,
+button:focus-visible,
+.portfolio-link:focus-visible {
+  outline: 3px solid #ffd633;
+  outline-offset: 2px;
+}

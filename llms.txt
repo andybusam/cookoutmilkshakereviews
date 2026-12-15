@@ -1,0 +1,68 @@
+# Cook Out Milkshake Reviews
+
+> The definitive ranking of Cook Out milkshakes. Katie Quine and Andy Busam ate all 46 flavors from one North Carolina Cook Out over one summer and scored each on a 17-point rubric.
+
+Site: https://cookoutmilkshakereviews.com/
+
+## Rubric (17 points max)
+
+- Color: 1
+- Bouquet: 1
+- Sweetness: 2
+- Body/Texture: 2
+- Flavor/Taste: 6
+- Finish: 1
+- Quality: 4
+
+## Ranking, best to worst
+
+1. Reese's Cup: 16.5/17. Pairing: Spicy Style Chicken Sandwich. The peanut butter in the Reese’s mellows the heat packed by a chicken sandwich with a bad temper.
+2. Blueberry: 16/17. Pairing: Cajun wrap; A good ass shake is deserving of a good ass pairing. All hail the cajun wrap, which you can order as a SIDE because Cook Out is the greatest restaurant of all time.
+3. Pumpkin Pie: 15.5/17. Pairing: Chicken tenders; Go for poultry to bring this Thanksgiving offering full circle.
+3. Peanut Butter Fudge: 15.5/17. Pairing: Sop up every last bit of goodness this shake can offer with Hush Puppies.
+3. Banana Peanut Butter: 15.5/17. Pairing: Original Style Hamburger. Make Elvis proud.
+3. Banana Pudding: 15.5/17. Pairing: If you don’t order the Barbecue Plate alongside this distinguished Southern offering, then bless your heart.
+3. Oreo Mint: 15.5/17. Pairing: Corn Dog. Since Oreo Mint is a full-bodied shake, the humble corn dog serves as an excellent palate cleanser. Oyster cracker : cabernet :: corn dog : oreo mint shake.
+8. Chocolate Chip Cheesecake: 15/17. Pairing: The Original Style Char-Grilled Chicken Sandwich is a light offering that balances out the decadence of the cheesecake shake.
+8. Walnut: 15/17. Pairing: The Steak Style Hamburger is a refined offering that pairs well with this classy nut shake.
+8. Mocha: 15/17. Pairing: A Bacon Ranch Wrap and Mocha shake go great with 4 a.m. regret on a late night Cook Out run. It’s the best pre-sunrise breakfast you could ask for.
+8. Chocolate Chip Mint: 15/17. Pairing: The Chocolate Chip Mint shake cleanses the palate nicely following a hearty Steak Style Hamburger.
+12. Fresh Peanut Butter: 14/17. Pairing: Order the Mustard Relish Hot Dog. The brininess of the relish cuts through the peanut butter flavor nicely, harking to the unusual peanut butter and pickle sandwiches that were a deli counter staple during the Great Depression.
+12. Banana Nut: 14/17. Pairing: Bacon cheddar hot dog; Banana nut bread is the best thing to wake up to in the morning. What’s a better complement to banana bread than breakfast’s favorite side dish: bacon? Also, who says you can’t eat tubed meat for brekkie?
+14. Banana: 13.5/17. Pairing: You already got your fruit for the day in this shake, so pair it with a healthy vegetable: slaw.
+15. Caramel Cheesecake: 13/17. Pairing: Mustard relish hot dog. The acidity from the pickle relish and mustard cuts through the density and decadence of the caramel cheesecake.
+15. Egg Nog: 13/17. Pairing: Honey mustard sauce so you can stew in Yuletide regret while making yet another bad life choice. Screw you, 2016.
+15. Oreo: 13/17. Pairing: Onion rings. They’re a worthy friend to a standby classic shake flavor.
+15. Chocolate Malt: 13/17. Pairing: Cheddar Style Hamburger. You can’t argue with a classic.
+15. Banana Pineapple: 13/17. Pairing: A multidimensional Honey Mustard Wrap pairs well with a multidimensional shake.
+15. Cherry Cobbler: 13/17. Pairing: BBQ Plate. The flavor of cherries melds well with smokey, complex flavor of barbecue.
+21. Banana Fudge: 12.5/17. Pairing: The banana fudge shake is a hearty offering, so go for a lighter meal of Cook Out Fries with Cheese — skip the chili.
+21. Snickers: 12.5/17. Pairing: There are a lot of elements to the Snickers shake, so keep your meal simple by ordering a Hot Dog.
+23. Strawberry: 12/17. Pairing: The Chicken Strip Sandwich, which won’t overpower the delicate nature of the strawberry.
+23. Orange Push Pop: 12/17. Pairing: Cook Out fries with cheese bc all the best things in life have an artificial orange hue.
+23. Red Cherry: 12/17. Pairing: The acid from the Texas Pete-topped BBQ Sandwich goes great with Red Cherry.
+23. Butterfinger: 12/17. Pairing: Chicken strips; The classiest thing next to finger food is finger-shaped food.
+27. Chocolate Nut: 11.5/17. Pairing: The saltiness of the BLT Sandwich serves as a nice complement to the sweetness of this shake.
+27. Blueberry Cheesecake: 11.5/17. Pairing: Food critics will tell you blueberry goes great with fancy ass Gruyere. Yeah, that’s great and all, but tell us: Have you ever tried a Cook Out quesadilla?
+29. Watermelon: 11/17. Pairing: Summer calls for watermelon and a Cook Out Style Hot Dog
+29. Strawberry Cheesecake: 11/17. Pairing: The heat of a Regular Spicy Style Chicken Sandwich kicks your taste buds into high gear after sipping this sweet shake. Add some danger to your life.
+29. Chocolate Cobbler: 11/17. Pairing: Cook Out Style Hamburger. A hearty shake reminiscent of Sunday supper’s favorite dessert meets its match in this burger that’s topped with equally hearty chili, slaw, mustard, and onion.
+32. Cappuchino: 10.5/17. Pairing: Dip hush puppies in this shake and never look back.
+32. Caramel Fudge: 10.5/17. Pairing: Barbecue Style Chicken Sandwich. The sweetness of the barbecue sauce works well with what is a balanced, sweet shake.
+34. Peach Cobbler: 10/17. Pairing: BBQ plate with slaw, fries, and hush puppies. This meal and shake combo is inspired by Cook Out’s North Carolina roots.
+35. Hershey's Chocolate: 9.5/17. Pairing: Hot dog with ketchup and mustard because AMERICA, land of the free, home of the tray.
+35. Heath Toffee: 9.5/17. Pairing: Steak Style Hamburger because you appreciate the finer things in life, and thou aren’t no heathen.
+35. Cherry Cheesecake: 9.5/17. Pairing: Onion rings help bring this gastronomic experience full circle.
+38. Banana Berry: 9/17. Pairing: BLT Sandwich; The saltiness of the bacon cuts through the sweetness of the cherry syrup.
+38. Vanilla: 9/17. Pairing: Sweet tea — A Cook Out employee on deep background told me that if you order it using the same inflection as Morgan Freeman, you can get a sweet tea milkshake. Consider it the diabeetus starter pack.
+38. Pineapple: 9/17. Pairing: Cajun Wrap. Let’s go somewhere exotic.
+41. M&M's: 8/17. Pairing: Chicken Nuggies because you don’t deserve to know the goodness of the wrap.
+41. Chocolate Cherry: 8/17. Pairing: BBQ Sandwich. The smokiness of the chopped meat is a nice companion to the sweetness of cherry in this shake.
+41. Caramel: 8/17. Pairing: Honey mustard. Take a shot to make up for the lack of flavor in the caramel shake.
+44. Double Chocolate: 6/17. Pairing: Cheerwine Float so you can drown out your tastebuds with a Cheerwine Float and wash away the flavor of this shake. Remind yourself that goodness still exists in this world.
+45. Peach: 5/17. Pairing: Hellman’s Ranch cups, and keep ’em coming. Stew in your singleness. Sling ‘em back ’til you’re numb. No regrats.
+45. Hi-C Fruit Punch: 5/17. Pairing: Wacky Tobaccy.
+
+## Support
+
+- Buy the reviewers a shake: https://buymeacoffee.com/andybusam

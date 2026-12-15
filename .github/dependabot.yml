@@ -1,0 +1,16 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    ignore:
+      # The site is built on Bootstrap 3. Moving to 4 or 5 is a redesign, not an update.
+      - dependency-name: bootstrap
+        update-types: ["version-update:semver-major"]
+      - dependency-name: font-awesome
+        update-types: ["version-update:semver-major"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

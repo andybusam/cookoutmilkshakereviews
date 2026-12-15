@@ -2,13 +2,15 @@
   "name": "cookout",
   "title": "Cook Out Milkshake Reviews",
   "version": "1.0.0",
-  "description": "Cookoutmilkshakereviews.com is a weird, intentionally irreverant, and poorly designed website that rates the most popular milkshakes at the Southern American fast food chain popular with people who have a limited budget and big appetite.",
-  "main": "gulpfile.js",
+  "description": "Cookoutmilkshakereviews.com is a weird, intentionally irreverent, and poorly designed website that rates the most popular milkshakes at the Southern American fast food chain popular with people who have a limited budget and big appetite.",
+  "main": "server.js",
   "scripts": {
-    "build:css": "sass scss/agency.scss css/agency.css && sass scss/agency.scss css/agency.min.css --style=compressed",
-    "vendor": "cp -R node_modules/bootstrap/dist vendor/bootstrap && cp node_modules/jquery/dist/jquery.min.js node_modules/jquery/dist/jquery.js vendor/jquery/ && cp -R node_modules/font-awesome/css node_modules/font-awesome/fonts vendor/font-awesome/",
     "start": "node server.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "node scripts/build.js",
+    "test": "node scripts/check-site.js",
+    "preview": "npm run build && npx wrangler dev",
+    "build:css": "sass scss/agency.scss css/agency.css --no-source-map && sass scss/agency.scss css/agency.min.css --style=compressed --no-source-map",
+    "vendor": "cp node_modules/bootstrap/dist/css/bootstrap.min.css vendor/bootstrap/css/ && cp node_modules/bootstrap/dist/js/bootstrap.min.js vendor/bootstrap/js/ && cp node_modules/bootstrap/dist/fonts/* vendor/bootstrap/fonts/ && cp node_modules/jquery/dist/jquery.min.js node_modules/jquery/dist/jquery.js vendor/jquery/ && cp node_modules/jquery.easing/jquery.easing.min.js vendor/jquery-easing/ && cp -R node_modules/font-awesome/css node_modules/font-awesome/fonts vendor/font-awesome/"
   },
   "repository": {
     "type": "git",
@@ -16,31 +18,23 @@
   },
   "keywords": [],
   "author": "",
-  "license": {
-    "type": "ISC",
-    "url": "https://opensource.org/licenses/ISC"
-  },
+  "license": "MIT",
   "type": "commonjs",
   "bugs": {
     "url": "https://github.com/andybusam/cookoutmilkshakereviews/issues"
   },
-  "homepage": "https://github.com/andybusam/cookoutmilkshakereviews#readme",
+  "homepage": "https://cookoutmilkshakereviews.com",
   "devDependencies": {
-    "browser-sync": "^3.0.4",
-    "gulp": "^3.9.1",
-    "gulp-clean-css": "^4.3.0",
-    "gulp-header": "^2.0.12",
-    "gulp-less": "^5.0.0",
-    "gulp-rename": "^2.1.0",
-    "gulp-sass": "^6.0.1",
-    "gulp-uglify": "^3.0.2",
-    "sass": "^1.97.3",
-    "serve": "^14.2.6"
+    "sass": "^1.97.3"
   },
   "dependencies": {
     "bootstrap": "^3.4.1",
     "font-awesome": "^4.7.0",
     "jquery": "^3.7.1",
-    "merge-stream": "^2.0.0"
+    "jquery.easing": "^1.4.1"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
   }
 }

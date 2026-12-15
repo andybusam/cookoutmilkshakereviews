@@ -1,0 +1,13 @@
+// Cloudflare deploy config. Cloudflare runs `npm run build`, then serves dist/ as a static site.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cookoutmilkshakereviews",
+  "compatibility_date": "2026-12-08",
+  "build": {
+    "command": "npm run build"
+  },
+  "assets": {
+    "directory": "dist",
+    "not_found_handling": "404-page"
+  }
+}
