@@ -145,3 +145,8 @@ button:focus-visible,
   outline: 3px solid #ffd633;
   outline-offset: 2px;
 }
+
+/* Footer hit counter line */
+.hit-counter-text {
+  color: #ffd633;
+}
