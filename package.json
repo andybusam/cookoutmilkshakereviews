@@ -25,12 +25,12 @@
   },
   "homepage": "https://cookoutmilkshakereviews.com",
   "devDependencies": {
-    "sass": "^1.97.3"
+    "sass": "^1.109.0"
   },
   "dependencies": {
     "bootstrap": "^3.4.1",
     "font-awesome": "^4.7.0",
-    "jquery": "^3.7.1",
+    "jquery": "^3.8.0",
     "jquery.easing": "^1.4.1"
   },
   "private": true,
