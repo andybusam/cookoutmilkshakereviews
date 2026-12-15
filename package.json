@@ -25,7 +25,7 @@
   },
   "homepage": "https://cookoutmilkshakereviews.com",
   "devDependencies": {
-    "sass": "^1.97.3"
+    "sass": "^1.109.0"
   },
   "dependencies": {
     "bootstrap": "^3.4.1",
