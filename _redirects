@@ -1,0 +1,7 @@
+# Cloudflare Pages redirects
+# Keep source files that aren't part of the website from being browsed directly.
+/package.json      /  301
+/package-lock.json /  301
+/server.js         /  301
+/scss/*            /  301
+/scripts/*         /  301
