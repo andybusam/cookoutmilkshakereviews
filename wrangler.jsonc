@@ -21,5 +21,13 @@
   "durable_objects": {
     "bindings": [{ "name": "HIT_COUNTER", "class_name": "HitCounter" }]
   },
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["HitCounter"] }]
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["HitCounter"] }],
+  // Settings for PR preview builds (`wrangler preview`). Each preview gets its own
+  // empty counter, so previews never touch the live count.
+  "previews": {
+    "vars": { "COUNTER_START": "0" },
+    "durable_objects": {
+      "bindings": [{ "name": "HIT_COUNTER", "class_name": "HitCounter" }]
+    }
+  }
 }
